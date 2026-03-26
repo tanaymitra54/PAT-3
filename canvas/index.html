@@ -4,18 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        canvas{
-            border: 1px solid black;
-        }
-        body{
-            margin: 0;
-        }
-    </style>
     <script src="canvas.js" defer></script>
 </head>
 <body>
     <h1>Hello world</h1>
-    <canvas></canvas>
+    <label for="age_area">Enter your age:</label>
+    <input type="text" placeholder="enter ur age" id="age_area">
+    <br>
+    <br>
+    <button id="calculate_age">calculate age</button>
+    <br>
+
+    <table id="table" border="2">
+        <thead>
+            <tr>
+                <th>Adult</th>
+                <th>Kids</th>
+            </tr>
+        </thead>
+        <tbody id="table_body">
+
+        </tbody>
+    </table>
+    <button id="count">count</button>
+    <div id="count_display"></div>
 </body>
 </html>
