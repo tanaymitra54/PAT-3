@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="tanay.js" defer></script>
+</head>
+<body>
+    <form action="submit" id="form">
+        <input type="text" placeholder="enter ur task of the day" id="taskInput">
+        <br>
+        <button id="create" type="button">create task</button>
+        <br>
+        <button id="delete" type="button">delete task</button>
+    </form>
+    <ul id="taskList"></ul>
+
+    <div class="calculator">
+        <input type="text" placeholder="enter the first number" id="first">
+        <br>
+        <input type="text" placeholder="enter the second number" id="second">
+        <br>
+        <input type="text" placeholder="sign" id="sign">
+        <br>
+        <button  id="calculate">calculate</button>
+        <div id="answer1"></div>
+    </div>
+    <br>
+    <br>
+
+    <div class="eligible" id="eligible">
+        <button>check eligibility</button>
+    </div>
+    <br>
+    <br>
+    <br>
+    <div class="labour-cost">
+        <input type="text" placeholder="rate/hour" id="rate-hour">
+        <input type="text" placeholder="hours-work" id="hours-work">
+        <input type="text" placeholder="materials-cost" id="materials-cost">
+        <button id="calculate-total">calculate total</button>
+        <div id="total"></div>
+    </div>
+    <br>
+    <br>
+
+    <table border="2">
+        <button id="temp_table">fill-table</button>
+        <tr>
+            <td id="temp_col">temp</td>
+            <td id="cat_col">category</td>
+        </tr>
+    </table>
+    <br>
+    <br>
+    <br>
+
+    <div>
+       <form id="form">
+        <label for="gender">Select your gender</label>
+            <select name="gender" id="gender">
+                <option value="male" name="gender">male</option>
+                <option value="female" name="gender">female</option>
+            </select>
+            <br>
+
+
+            <label for="weight">Weight</label>
+            <br>
+            <input type="text" placeholder="enter ur weight" id="weight" name="weight">
+            <br>
+            <br>
+
+            <label for="height">height</label>
+            <br>
+            <input type="text" placeholder="enter ur height" id="height" name="height">
+            <br>
+            <button id="BMI_calculate">calculate BMI</button>
+            <br>
+
+            <textarea name="BMI_display" id="BMI_display" placeholder="BMI will be displayed here"></textarea>
+       </form>
+
+       <div id="changeText">
+            <p id="Tanay">
+                Tanay Mitra
+            </p>
+            <button id="change_text"> change text</button>
+            <button id="change_bg">change background</button>
+       </div>
+
+       
+
+    </div>
+</body>
+</html>
